@@ -33,6 +33,7 @@ I'm Sumitro Aji Prabowo <img src="https://media4.giphy.com/media/PhTSmzCqkliqIJ9
 ## Open source
 
 - [go-routeros](https://github.com/Cepat-Kilat-Teknologi/go-routeros): Go client for MikroTik RouterOS, covering the REST API (v7) and the API protocol (v6 and v7).
+- [snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte): REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP, with Docker and Helm.
 
 <br />
 
