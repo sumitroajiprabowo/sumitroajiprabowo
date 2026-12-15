@@ -30,6 +30,12 @@ I'm Sumitro Aji Prabowo <img src="https://media4.giphy.com/media/PhTSmzCqkliqIJ9
   
 <br />
   
+## Open source
+
+- [go-routeros](https://github.com/Cepat-Kilat-Teknologi/go-routeros): Go client for MikroTik RouterOS, covering the REST API (v7) and the API protocol (v6 and v7).
+
+<br />
+
 ## Connect with me
 [![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/sumitroajiprabowo)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:sumitroajiprabowo@gmail.com)
